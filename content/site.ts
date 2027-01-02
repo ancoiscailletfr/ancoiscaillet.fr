@@ -60,7 +60,6 @@ export function person(lang: Lang) {
 
 // Update by hand; the monthly routine asks whether it is still accurate.
 export type Status =
-  | { state: 'off' | 'available'; until: null }
-  | { state: 'soon'; until: string | null };
+  { state: 'off' | 'available'; until: null } | { state: 'soon'; until: string | null };
 
 export const status: Status = { state: 'off', until: null };
